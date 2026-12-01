@@ -1,0 +1,26 @@
+{
+  "categorias_modelo_2020_2025.csv": {
+    "bytes": 893051,
+    "sha256": "ef2a3ac6b184999252f50725c0bd1e991f302096da9769175dd06a844ca5f397"
+  },
+  "dataset_base_municipal_2020_2025.csv": {
+    "bytes": 2273072,
+    "sha256": "b3d7b4f137ff189104dbedfde3c206b81c7f0dc9e961b8a723698d2fb70f0808"
+  },
+  "gasto_generica_2020_2025.csv": {
+    "bytes": 3817390,
+    "sha256": "bf59398a68af9d9beb4d137b2f8c2b4bcc04bb88af79ff8bbfef7169a62214f2"
+  },
+  "metricas_modelo_2020_2025.csv": {
+    "bytes": 380,
+    "sha256": "a92158117191aad37ed4c4712bcf7fccc07caf3aafdca31a12a2f0d2aa2c1c4b"
+  },
+  "propuesta_modelo_2020_2025.csv": {
+    "bytes": 1687173,
+    "sha256": "db9ba9edb799d4360ed707af63569a893ee088b809241f80b52bcdf1e0f82b39"
+  },
+  "resultado_modelo_2020_2025.csv": {
+    "bytes": 4236222,
+    "sha256": "0d28c6ed8215f7dc3aca1fdd641bc9aaebb5e67038162b2de9507985c5082f90"
+  }
+}

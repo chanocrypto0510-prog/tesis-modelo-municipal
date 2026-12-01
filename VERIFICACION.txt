@@ -1,0 +1,8 @@
+Inicio: correcto
+Ficha de registros: correcto
+Métricas de calidad: correcto
+Resultado de la investigación: correcto
+Escenario optimizado Huanchaco 2021 y gráfico: correcto
+Integridad de los seis CSV: correcta
+Entorno probado: Python 3.12 y dependencias de requirements.txt.
+Pendiente: instalación y validación en el servidor remoto.
